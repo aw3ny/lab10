@@ -1,3 +1,5 @@
 <Solution>
   <Project Path="lab10/lab10.csproj" />
+  <Project Path="lab11/lab11.csproj" Id="35b66664-213a-4297-968d-83c9ffc23188" />
+  <Project Path="polimorphizm/polimorphizm.csproj" Id="bd04f352-1669-43d5-a6f9-a38c07e3e2ca" />
 </Solution>
